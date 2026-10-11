@@ -1,5 +1,7 @@
 # Airdrops by NanogenLabs
 
+[Official NanogenLabs website, manuals and player commands](https://www.nanogenlabsofficial.com)
+
 Configurable supply drops, landmark encounters and rewards for Minecraft Paper servers. Race to Common, Rare, Epic and Legendary drops, complete encounters, hold your claim and collect the loot.
 
 ## Choose your Minecraft version
