@@ -1,9 +1,4 @@
-# Worldfall — formerly AirDrops
-
-**Drops. Encounters. Adventure.**
-
-Worldfall is the new name for AirDrops. Current releases still use the AirDrops name. Existing download links, JARs, data folders, commands and permissions remain unchanged; no migration is needed for this branding update.
-
+# Airdrops by NanogenLabs
 
 [Official NanogenLabs website, manuals and player commands](https://www.nanogenlabsofficial.com)
 
